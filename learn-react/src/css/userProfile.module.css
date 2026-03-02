@@ -1,0 +1,11 @@
+.heading {
+  color: red;
+}
+
+.cardStyle {
+  border: 1px solid #ffffff;
+  background: #cccccc42;
+  box-shadow: 1px 1px 1px 1px #ccc;
+  width: 200px;
+  margin: 10px;
+}
